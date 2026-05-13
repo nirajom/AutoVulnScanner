@@ -2,7 +2,7 @@
 
 **Automated Vulnerability Scanning System with Web Dashboard**
 
-> Penetration Testing Project — B.Tech CSE (Cybersecurity)
+> Penetration Testing Project — B.Tech CSE
 
 ---
 
@@ -328,7 +328,7 @@ sudo $(which python) app.py
 
 ## 👤 Author
 
-**Niraj Om** — B.Tech CSE (Cybersecurity)  
+**Om Niraj** — B.Tech CSE   
 GitHub: [@nirajom](https://github.com/nirajom)
 
 ---
