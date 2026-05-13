@@ -325,12 +325,6 @@ sudo $(which python) app.py
 - [APScheduler Documentation](https://apscheduler.readthedocs.io/)
 
 ---
-
-## 👤 Author
-
-**Om Niraj** — B.Tech CSE   
-GitHub: [@nirajom](https://github.com/nirajom)
-
 ---
 
 *⚠️ Disclaimer: This tool is for educational and authorized penetration testing purposes only. Do not scan networks or systems without proper written authorization. Unauthorized scanning is illegal.*
