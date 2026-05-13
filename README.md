@@ -1,4 +1,4 @@
-# 🛡️ AutoVulnScanner v2.0
+# AutoVulnScanner v2.0
 
 **Automated Vulnerability Scanning System with Web Dashboard**
 
@@ -6,11 +6,11 @@
 
 ---
 
-## 📋 Problem Statement
+## Problem Statement
 
 *A company lacks continuous security monitoring. Design and implement an automated vulnerability scanning system that performs scheduled scans and generates periodic reports.*
 
-## 🎯 What This Does
+## What This Does
 
 A real-time web-based vulnerability scanner with full GUI. You add target IPs (vulnerable machines), select scan type, click scan — it runs **real Nmap** and shows **real vulnerabilities** with CVSS scores, CVE IDs, and fixes.
 
@@ -18,22 +18,22 @@ A real-time web-based vulnerability scanner with full GUI. You add target IPs (v
 
 ---
 
-## ✨ Features
+##Features
 
-- 🌐 **Web Dashboard** — Browser-based GUI to manage everything
-- 📡 **7 Scan Profiles** — Quick, Standard, Deep, Stealth, Vuln Scripts, SMB, Web
-- 🔍 **Real Nmap Scanning** — Actual nmap runs under the hood
-- 🐛 **CVE Detection** — Matches service banners against known vulnerability database
-- ⚠️ **Dangerous Port Alerts** — Flags risky ports (Telnet, FTP, Redis, MongoDB, SMB etc.)
-- 📜 **NSE Script Parsing** — Reads nmap vuln script output for confirmed CVEs
-- ⏱️ **Scheduled Scans** — Recurring scans every N minutes/hours/days
-- 📄 **HTML Reports** — Downloadable professional vulnerability reports
-- 💾 **SQLite Database** — All data stored locally
-- 📋 **Live Scan Logs** — Real-time nmap output visible in dashboard
+- **Web Dashboard** — Browser-based GUI to manage everything
+- **7 Scan Profiles** — Quick, Standard, Deep, Stealth, Vuln Scripts, SMB, Web
+- **Real Nmap Scanning** — Actual nmap runs under the hood
+- **CVE Detection** — Matches service banners against known vulnerability database
+- **Dangerous Port Alerts** — Flags risky ports (Telnet, FTP, Redis, MongoDB, SMB etc.)
+- **NSE Script Parsing** — Reads nmap vuln script output for confirmed CVEs
+- **Scheduled Scans** — Recurring scans every N minutes/hours/days
+- **HTML Reports** — Downloadable professional vulnerability reports
+- **SQLite Database** — All data stored locally
+- **Live Scan Logs** — Real-time nmap output visible in dashboard
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -59,7 +59,7 @@ A real-time web-based vulnerability scanner with full GUI. You add target IPs (v
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 AutoVulnScanner/
@@ -75,7 +75,7 @@ AutoVulnScanner/
 
 ---
 
-## ⚙️ How to Download and Run
+## How to Download and Run
 
 ### Requirements
 
@@ -136,9 +136,9 @@ http://localhost:5000
 
 ---
 
-## 🚀 How to Use
+## How to Use
 
-### 1️⃣ Add Targets
+### Add Targets
 
 Go to **Targets** tab → Enter name + IP of your vulnerable VM → Click **Add Target**
 
@@ -149,11 +149,11 @@ Example targets:
 | Metasploitable | 192.168.122.10 | Metasploitable 2 VM |
 | DVWA-Server | 192.168.122.15 | Damn Vulnerable Web App |
 
-### 2️⃣ Start a Scan
+### Start a Scan
 
 Go to **New Scan** tab → Select targets → Choose scan profile → Click **Start Scan**
 
-### 3️⃣ View Results
+### View Results
 
 Scan page shows:
 - Live nmap logs in real-time
@@ -162,11 +162,11 @@ Scan page shows:
 - CVSS scores and CVE IDs
 - Remediation steps for each finding
 
-### 4️⃣ Download Report
+### Download Report
 
 Click **HTML Report** button on any completed scan → Opens a professional vulnerability report in browser → Save/Print as needed
 
-### 5️⃣ Schedule Recurring Scans
+### Schedule Recurring Scans
 
 Go to **Schedules** tab → Set:
 - Schedule name (e.g., "Nightly Scan")
@@ -178,7 +178,7 @@ The system will automatically run scans at the configured interval.
 
 ---
 
-## 📊 Scan Profiles
+## Scan Profiles
 
 | Profile | What It Does | Nmap Arguments | Time |
 |---------|-------------|-----------|------|
@@ -192,7 +192,7 @@ The system will automatically run scans at the configured interval.
 
 ---
 
-## 🔍 How Vulnerability Detection Works
+## How Vulnerability Detection Works
 
 ### Detection Methods
 
@@ -230,7 +230,7 @@ The system will automatically run scans at the configured interval.
 
 ---
 
-## 🧪 Recommended Lab Setup
+## Recommended Lab Setup
 
 ### Vulnerable VMs for Testing
 
@@ -256,7 +256,7 @@ The system will automatically run scans at the configured interval.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |-----------|---------|
@@ -269,7 +269,7 @@ The system will automatically run scans at the configured interval.
 
 ---
 
-## 📸 Dashboard Pages
+## Dashboard Pages
 
 | Page | Description |
 |------|-------------|
@@ -284,7 +284,7 @@ The system will automatically run scans at the configured interval.
 
 ---
 
-## ⚠️ Troubleshooting
+## Troubleshooting
 
 ### "Permission denied" on database
 
@@ -314,7 +314,7 @@ sudo $(which python) app.py
 
 ---
 
-## 📚 References
+## References
 
 - [Nmap Official Documentation](https://nmap.org/book/man.html)
 - [NVD — National Vulnerability Database](https://nvd.nist.gov/)
@@ -325,6 +325,3 @@ sudo $(which python) app.py
 - [APScheduler Documentation](https://apscheduler.readthedocs.io/)
 
 ---
----
-
-*⚠️ Disclaimer: This tool is for educational and authorized penetration testing purposes only. Do not scan networks or systems without proper written authorization. Unauthorized scanning is illegal.*
